@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/masterKnife/static/css/main.40239910.css",
-    "main.js": "/masterKnife/static/js/main.e21c6a50.js",
+    "main.js": "/masterKnife/static/js/main.f7b76143.js",
     "static/media/headerImg.jpeg": "/masterKnife/static/media/headerImg.3863b799fdabf2fb971d.jpeg",
     "index.html": "/masterKnife/index.html",
     "main.40239910.css.map": "/masterKnife/static/css/main.40239910.css.map",
-    "main.e21c6a50.js.map": "/masterKnife/static/js/main.e21c6a50.js.map"
+    "main.f7b76143.js.map": "/masterKnife/static/js/main.f7b76143.js.map"
   },
   "entrypoints": [
     "static/css/main.40239910.css",
-    "static/js/main.e21c6a50.js"
+    "static/js/main.f7b76143.js"
   ]
 }
